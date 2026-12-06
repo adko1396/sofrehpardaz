@@ -33,7 +33,7 @@ $send_scene = mysqli_fetch_assoc($send_query_scene);
 
 #SQL ingshin
 
-if(isset($_POST["submit"])) {
+if(isset($_POST["submit"]) && "1" != $send_scene["scene"]) {
 
 
 
